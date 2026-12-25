@@ -9,16 +9,16 @@ author_profile: true
 
 ## 2026
 [17] Song, K., Knighton, J., Qiu, S., Yang, X., Suh, J. W., Tavares, J. V., 
-Liu, Y., Tai, X., Fahey, R., Neigh, C. S. R., Callahan, R., Hong, F., Li, T., Grinstead, A., Ren, W., 
-Witharana, C., Hedges, S. B., Yang, Z., Leite, R. V., Bittencourt, P. R. L., & Zhu, Z. (2026). 
-Physiological fidelity of a satellite-derived forest resilience indicator in the Amazon. 
-Nature Ecology & Evolution. [[pdf]](https://faluhong.github.io/files/2026_TAC_validation_Nature_Ecology_Evolution.pdf) 
+Liu, Y., Tai, X., Fahey, R., Neigh, C. S. R., Callahan, R., 
+**Hong, F.**, Li, T., Grinstead, A., Ren, W., Witharana, C., 
+Hedges, S. B., Yang, Z., Leite, R. V., Bittencourt, P. R. L., & Zhu, Z. (2026). Physiological fidelity of a satellite-derived forest resilience indicator in the Amazon. 
+Nature Ecology & Evolution, 10(9), 1682–1693. [[pdf]](https://faluhong.github.io/files/2026_TAC_validation_Nature_Ecology_Evolution.pdf) 
 [[link]](https://www.nature.com/articles/s41559-026-03116-z) 
 
 [16] Li, T., Wang, Z., Kyba, C. C. M., Román, M. O., Seto, K. C., Yang, Y., Qiu, S., 
 Kuester, T., Fragkias, M., Chen, X., Meyer, T. H., Rittenhouse, C. D., Tai, X., Cullerton, M., 
 **Hong, F.**, Grinstead, A., Song, K., Suh, J. W., Yang, X., Kalb, V. L., Deng, C., & Zhu, Z. (2026). 
-Satellite imagery reveals increasing volatility in human night-time activity. Nature, 652, 379–386. [[pdf]](https://faluhong.github.io/files/2026_Global_ALAN_changes_Nature.pdf) 
+Satellite imagery reveals increasing volatility in human night-time activity. _Nature_, 652, 379–386. [[pdf]](https://faluhong.github.io/files/2026_Global_ALAN_changes_Nature.pdf) 
 [[link]](https://www.nature.com/articles/s41586-026-10260-w) 
 
 ## 2025
