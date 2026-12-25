@@ -12,7 +12,7 @@ author_profile: true
 Liu, Y., Tai, X., Fahey, R., Neigh, C. S. R., Callahan, R., 
 **Hong, F.**, Li, T., Grinstead, A., Ren, W., Witharana, C., 
 Hedges, S. B., Yang, Z., Leite, R. V., Bittencourt, P. R. L., & Zhu, Z. (2026). Physiological fidelity of a satellite-derived forest resilience indicator in the Amazon. 
-Nature Ecology & Evolution, 10(9), 1682–1693. [[pdf]](https://faluhong.github.io/files/2026_TAC_validation_Nature_Ecology_Evolution.pdf) 
+_Nature Ecology & Evolution_, 10(9), 1682–1693. [[pdf]](https://faluhong.github.io/files/2026_TAC_validation_Nature_Ecology_Evolution.pdf) 
 [[link]](https://www.nature.com/articles/s41559-026-03116-z) 
 
 [16] Li, T., Wang, Z., Kyba, C. C. M., Román, M. O., Seto, K. C., Yang, Y., Qiu, S., 
@@ -22,7 +22,9 @@ Satellite imagery reveals increasing volatility in human night-time activity. _N
 [[link]](https://www.nature.com/articles/s41586-026-10260-w) 
 
 ## 2025
-[15] Qiu, S., Zhu, Z., Yang, X., Woodcock, C. E., Fahey, R. T., Stehman, S., Zhang, Y., Cullerton, M., Grinstead, A., **Hong, F.**, Song, K., Suh, J. W., Li, T., Ren, W., & Nemani, R. R. (2025). A shift from human-directed to undirected wild land disturbances in the USA. Nature Geoscience, 18(10), 989-996. 
+[15] Qiu, S., Zhu, Z., Yang, X., Woodcock, C. E., Fahey, R. T., Stehman, S., Zhang, Y., Cullerton, M., Grinstead, A., 
+**Hong, F.**, Song, K., Suh, J. W., Li, T., Ren, W., & Nemani, R. R. (2025). 
+A shift from human-directed to undirected wild land disturbances in the USA. _Nature Geoscience_, 18(10), 989-996. 
 [[pdf]](https://faluhong.github.io/files/2025_US_disturbance_agent_Nature_Geoscience.pdf) 
 [[link]](https://www.nature.com/articles/s41561-025-01792-3) 
 
